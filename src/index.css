@@ -58,3 +58,9 @@ body {
   background-color: #F48FCD;
   color: black;
 }
+
+@media (min-width: 768px) {
+  html {
+    font-size: 80%;
+  }
+}
