@@ -105,7 +105,7 @@ export default function Contato({ idioma = 'pt' }) {
         </Revelar>
       </div>
 
-      <div className="h-[2px] bg-linear-to-r from-white via-black to-white dark:from-slate-950 dark:via-white dark:to-slate-950" />
+      <div className="h-[2px] bg-linear-to-r from-white via-slate-600 to-white dark:from-slate-950 dark:via-white dark:to-slate-950" />
       <footer className="relative flex flex-col items-center justify-between gap-3 px-6 py-6 text-sm sm:flex-row md:px-[14vw]">
         <p>
           © {new Date().getFullYear()} {nome}
