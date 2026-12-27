@@ -35,7 +35,7 @@ function Bolinhas({ nivel, nomes }) {
         >
           <span
             className={`block size-3 rounded-full transition duration-200 group-hover:scale-150 group-focus-visible:scale-150 ${
-              i < nivel ? 'bg-black' : 'bg-gray-500/60'
+              i < nivel ? 'bg-[#3b1730]' : 'bg-gray-500/60'
             }`}
           />
           <span
@@ -57,7 +57,7 @@ export default function Sobre({ idioma = 'pt' }) {
   return (
     <section
       id="sobre"
-      className="min-h-svh overflow-x-clip bg-[#F48FCD] px-6 md:px-[12vw] pb-24 pt-24 text-black"
+      className="min-h-svh overflow-x-clip bg-[#fc6d95] px-6 md:px-[12vw] pb-24 pt-24 text-black dark:bg-[#ed6d91] dark:text-[#ffebf3]"
     >
       <Digitacao
         key={idioma}
@@ -127,8 +127,8 @@ export default function Sobre({ idioma = 'pt' }) {
                 <li key={i}>
                   <Revelar atraso={i * 100}>
                     <div className="group relative pb-8 pl-8">
-                      <span className="absolute bottom-0 left-[5px] top-5 border-l-2 border-dotted border-black/70" />
-                      <span className="absolute left-0 top-1.5 size-3 rounded-full bg-black ring-black/15 transition-all duration-300 group-hover:scale-125 group-hover:ring-8" />
+                      <span className="absolute bottom-0 left-[5px] top-5 border-l-2 border-dotted border-[#3b1730]/70" />
+                      <span className="absolute left-0 top-1.5 size-3 rounded-full bg-[#3b1730] ring-black/15 transition-all duration-300 group-hover:scale-125 group-hover:ring-8" />
                       <div className="rounded-xl px-3 py-1 transition duration-300">
                         <h4 className="text-[clamp(0.9rem,1.3vw,1.25rem)] font-semibold uppercase">
                           {item.titulo}

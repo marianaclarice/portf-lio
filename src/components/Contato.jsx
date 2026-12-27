@@ -57,7 +57,7 @@ export default function Contato({ idioma = 'pt' }) {
   return (
     <section
       id="contato"
-      className="relative flex min-h-[85svh] flex-col overflow-hidden bg-white text-black dark:bg-slate-950 dark:text-white"
+      className="relative flex min-h-[85svh] flex-col overflow-hidden bg-white text-black dark:bg-[#171616] dark:text-[#eeeef0]"
     >
       <div className="quadriculado pointer-events-none absolute inset-x-[5%] top-[10%] h-[70%]" />
 

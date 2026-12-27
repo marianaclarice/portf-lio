@@ -51,7 +51,7 @@ export default function Navbar({ t, idioma, trocarIdioma, escuro, trocarTema }) 
         </div>
       </nav>
       <div
-        className={`h-[2px] bg-linear-to-r from-white via-black to-white transition-opacity duration-300 dark:from-slate-950 dark:via-white dark:to-slate-950 ${
+        className={`h-[1.5px] bg-linear-to-r from-white via-[#0c0c0c] to-[#ebdfe8] transition-opacity duration-300 dark:from-slate-950 dark:via-white dark:to-slate-950 ${
           passouDoInicio ? 'opacity-0' : 'opacity-100'
         }`}
       />

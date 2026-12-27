@@ -17,7 +17,7 @@ function Grupo({ escondido }) {
 
 export default function Marquee() {
   return (
-    <div className="w-full overflow-hidden bg-linear-to-r from-[#F48FCD] via-white to-[#F48FCD] py-3 font-semibold uppercase text-black text-xs dark:via-slate-950 dark:text-white">
+    <div className="w-full overflow-hidden bg-linear-to-r from-[#fc6d95] via-white to-[#fc6d95] py-3 font-semibold uppercase text-black text-xs dark:from-[#ed6d91] dark:via-[#171616] dark:to[#ed6d91] dark:text-white">
       <div className="marquee flex w-max">
         <Grupo />
         <Grupo escondido />

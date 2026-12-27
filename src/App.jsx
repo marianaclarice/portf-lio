@@ -23,7 +23,7 @@ export default function App() {
   }
 
   return (
-    <div className="relative bg-white text-slate-900 dark:bg-slate-950 dark:text-white">
+    <div className="relative bg-white text-slate-900 dark:bg-[#171616] dark:text-[#eeeef0]">
       <Navbar t={t} idioma={idioma} trocarIdioma={trocarIdioma} escuro={escuro} trocarTema={trocarTema} />
       <main>
         <Inicio t={t} />

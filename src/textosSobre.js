@@ -2,7 +2,7 @@ export const textosSobre = {
   pt: {
     saudacao: 'hello world! i am',
     nome: 'Mariana Clarice.',
-    bio: 'Estudante de Análise e Desenvolvimento de Sistemas com uma forte queda por design. Lorem ipsum sit dolor amet lorem ipsum sit dolor amet lorem ipsum sit dolor amet lorem ipsum sit dolor amet.',
+    bio: 'Desenvolvedora e estudante de Análise e Desenvolvimento de Sistemas, com uma forte queda por design. Sobrevivente da era dos blogs, comecei a criar layouts personalizados cedo, mas só comecei a codar na faculdade. Hoje gosto de transformar ideias em experiencias digitais funcionais.',
     idiomas: 'Idiomas',
     stack: 'Tech stack',
     formacao: 'Formação e experiência',

@@ -24,12 +24,19 @@ export default function Inicio({ t }) {
               public/portfolio.png
             </div>
           ) : (
-            <img
-              src={`${import.meta.env.BASE_URL}portfolio.png`}
-              alt="Portfolio"
-              onError={() => setSemImagem(true)}
-              className="pointer-events-none relative h-auto w-full scale-125"
-            />
+            <>
+              <img
+                src={`${import.meta.env.BASE_URL}portfolio.png`}
+                alt="Portfolio"
+                onError={() => setSemImagem(true)}
+                className="pointer-events-none relative block h-auto w-full scale-125 dark:hidden"
+              />
+              <img
+                src={`${import.meta.env.BASE_URL}portfolio-branco.png`}
+                alt="Portfolio"
+                className="pointer-events-none relative hidden h-auto w-full scale-125 dark:block"
+              />
+            </>
           )}
 
           <ItensFlutuantes t={t} />
